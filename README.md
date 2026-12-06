@@ -18,3 +18,7 @@ A quantum classifier generally accepts a small number of encoded features. This 
 ## Status and limitations
 
 This is an architectural research prototype, not a completed quantum classifier. The bottleneck verification notebook contains mock modules, simulated sample counts, synthetic features and example accuracy values; these are diagnostic scaffolding, not measured model performance. No trained end-to-end classifier or complete dataset is present here. Use Python, PyTorch and Jupyter, adapt local data paths, and validate against actual held-out data before drawing conclusions.
+
+## Run the notebooks
+
+Open Jupyter with `jupyter lab` and inspect setup and the local paths before selecting a notebook. PyTorch and NumPy support the baseline and bottleneck experiments. PennyLane appears in the setup work. The [GTSRB dataset](https://github.com/houbensebastian/GermanTrafficSignBenchmarks) by Stallkamp and colleagues is referenced by the feature and bottleneck notebooks. The exact local CSV split and checkpoint provenance are unrecorded. No manifest or lockfile pins the environment. No standalone tests are included. The notebook commands and diagnostics were untested during this review.
